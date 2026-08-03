@@ -36,6 +36,25 @@ import templatesBusiness from '@/assets/portfolio/templates-business.jpg';
 import templatesLanding from '@/assets/portfolio/templates-landing.jpg';
 import ebookBusiness from '@/assets/portfolio/ebook-business.jpg';
 import ebookLayout from '@/assets/portfolio/ebook-layout.jpg';
+import webEducation from '@/assets/portfolio/web-education.jpg';
+import webTravel from '@/assets/portfolio/web-travel.jpg';
+import mobileShopping from '@/assets/portfolio/mobile-shopping.jpg';
+import mobileTravel from '@/assets/portfolio/mobile-travel.jpg';
+import designUserflow from '@/assets/portfolio/design-userflow.jpg';
+import marketingSocial from '@/assets/portfolio/marketing-social.jpg';
+import marketingContent from '@/assets/portfolio/marketing-content.jpg';
+import backendDatabase from '@/assets/portfolio/backend-database.jpg';
+import cloudKubernetes from '@/assets/portfolio/cloud-kubernetes.jpg';
+import animationLogomotion from '@/assets/portfolio/animation-logomotion.jpg';
+import logoFitness from '@/assets/portfolio/logo-fitness.jpg';
+import brandingPackaging from '@/assets/portfolio/branding-packaging.jpg';
+import wordpressRealestate from '@/assets/portfolio/wordpress-realestate.jpg';
+import shopifyElectronics from '@/assets/portfolio/shopify-electronics.jpg';
+import wixRestaurant from '@/assets/portfolio/wix-restaurant.jpg';
+import webflowPortfolio from '@/assets/portfolio/webflow-portfolio.jpg';
+import squarespaceArtist from '@/assets/portfolio/squarespace-artist.jpg';
+import templatesPortfolio from '@/assets/portfolio/templates-portfolio.jpg';
+import ebookCookbook from '@/assets/portfolio/ebook-cookbook.jpg';
 
 export interface PortfolioProject {
   id: number;
@@ -487,6 +506,215 @@ export const portfolioProjects: PortfolioProject[] = [
     image: ebookLayout,
     color: 'from-sky-400 to-indigo-500',
     results: ['Reflowable EPUB', 'Consistent grid', 'Accessible text'],
+  },
+  {
+    id: 39,
+    title: 'Online Learning Platform',
+    category: 'web',
+    categoryLabel: 'Web Development',
+    description: 'Course marketplace with video lessons, quizzes, student progress tracking, and instructor payouts.',
+    tech: ['React', 'Node.js', 'PostgreSQL', 'Mux'],
+    image: webEducation,
+    color: 'from-emerald-400 to-teal-500',
+    results: ['18k enrolled students', '92% lesson completion', '340 courses live'],
+  },
+  {
+    id: 40,
+    title: 'Travel Booking Website',
+    category: 'web',
+    categoryLabel: 'Web Development',
+    description: 'Flight and stay booking site with live availability, dynamic pricing, and multi-currency checkout.',
+    tech: ['Next.js', 'Redis', 'Stripe', 'Amadeus API'],
+    image: webTravel,
+    color: 'from-sky-400 to-blue-500',
+    results: ['+52% booking completion', '9 currencies', '1.6s TTFB'],
+  },
+  {
+    id: 41,
+    title: 'Fashion Shopping App',
+    category: 'mobile',
+    categoryLabel: 'Mobile Apps',
+    description: 'Mobile storefront with visual search, wishlists, one-tap checkout, and personalised feeds.',
+    tech: ['React Native', 'Algolia', 'Apple Pay'],
+    image: mobileShopping,
+    color: 'from-pink-300 to-purple-400',
+    results: ['+38% mobile revenue', '2.4 min avg checkout', '4.6 rating'],
+  },
+  {
+    id: 42,
+    title: 'Travel Companion App',
+    category: 'mobile',
+    categoryLabel: 'Mobile Apps',
+    description: 'Trip planner with offline itineraries, boarding pass wallet, and local recommendations.',
+    tech: ['Flutter', 'Offline Sync', 'Maps SDK'],
+    image: mobileTravel,
+    color: 'from-teal-300 to-cyan-500',
+    results: ['Works fully offline', '85k trips planned', 'Editor pick'],
+  },
+  {
+    id: 43,
+    title: 'User Flow & Wireframe Study',
+    category: 'design',
+    categoryLabel: 'UI/UX Design',
+    description: 'Discovery workshop, journey mapping, and low-fidelity wireframes before a full product redesign.',
+    tech: ['Figjam', 'Wireframing', 'Journey Mapping'],
+    image: designUserflow,
+    color: 'from-slate-300 to-blue-400',
+    results: ['14 flows mapped', '3 usability rounds', '-27% drop-off'],
+  },
+  {
+    id: 44,
+    title: 'Social Media Content Kit',
+    category: 'marketing',
+    categoryLabel: 'Digital Marketing',
+    description: 'Monthly social content system with post templates, reels hooks, and community management playbook.',
+    tech: ['Meta Suite', 'Canva', 'Analytics'],
+    image: marketingSocial,
+    color: 'from-rose-300 to-fuchsia-400',
+    results: ['+128% engagement', '+24k followers', '90 posts/quarter'],
+  },
+  {
+    id: 45,
+    title: 'Content Marketing Engine',
+    category: 'marketing',
+    categoryLabel: 'Digital Marketing',
+    description: 'Editorial calendar, topic clusters, and distribution workflow that compounds organic reach.',
+    tech: ['Content Ops', 'Notion', 'GA4'],
+    image: marketingContent,
+    color: 'from-green-300 to-emerald-500',
+    results: ['64 articles shipped', '+180% blog sessions', '31% assisted revenue'],
+  },
+  {
+    id: 46,
+    title: 'Database Design & Optimisation',
+    category: 'backend',
+    categoryLabel: 'Backend',
+    description: 'Schema modelling, indexing strategy, and query tuning for a high-write analytics workload.',
+    tech: ['PostgreSQL', 'Prisma', 'Indexing'],
+    image: backendDatabase,
+    color: 'from-blue-300 to-indigo-400',
+    results: ['-72% query time', '4B rows handled', 'Zero data loss migration'],
+  },
+  {
+    id: 47,
+    title: 'Kubernetes Platform Setup',
+    category: 'cloud',
+    categoryLabel: 'Cloud & DevOps',
+    description: 'Managed Kubernetes cluster with autoscaling, blue-green rollouts, and cost guardrails.',
+    tech: ['Kubernetes', 'Helm', 'ArgoCD'],
+    image: cloudKubernetes,
+    color: 'from-cyan-300 to-sky-500',
+    results: ['Auto-scale to 40 pods', '-45% cloud spend', '99.95% availability'],
+  },
+  {
+    id: 48,
+    title: 'Logo Motion Reveal',
+    category: 'animation',
+    categoryLabel: 'Video Animation',
+    description: 'Animated logo stings and lower thirds delivered as a reusable brand motion package.',
+    tech: ['After Effects', 'Motion Branding', 'Sound Design'],
+    image: animationLogomotion,
+    color: 'from-orange-300 to-amber-500',
+    results: ['6 sting variants', '4K + vertical cuts', 'Full motion guide'],
+  },
+  {
+    id: 49,
+    title: 'Fitness Brand Logo',
+    category: 'logo',
+    categoryLabel: 'Logo Design',
+    description: 'Bold monogram mark and stencil wordmark built for gym signage, apparel, and app icons.',
+    tech: ['Illustrator', 'Monogram', 'Type Design'],
+    image: logoFitness,
+    color: 'from-lime-400 to-green-600',
+    results: ['Apparel-ready files', 'Mono + colour sets', 'App icon kit'],
+  },
+  {
+    id: 50,
+    title: 'Packaging & Brand Kit',
+    category: 'branding',
+    categoryLabel: 'Branding',
+    description: 'Retail packaging system with boxes, labels, tote bags, and unboxing inserts.',
+    tech: ['Packaging Design', 'Dielines', 'Print Ready'],
+    image: brandingPackaging,
+    color: 'from-amber-200 to-rose-300',
+    results: ['9 SKUs designed', 'Print-approved dielines', '+29% shelf recall'],
+  },
+  {
+    id: 51,
+    title: 'Real Estate WordPress Site',
+    category: 'wordpress',
+    categoryLabel: 'WordPress',
+    description: 'Agency site with IDX listing feed, saved searches, and lead routing to agents.',
+    tech: ['WordPress', 'IDX Feed', 'CRM Sync'],
+    image: wordpressRealestate,
+    color: 'from-yellow-300 to-amber-500',
+    results: ['+140% listing views', 'Auto lead routing', 'Self-serve editing'],
+  },
+  {
+    id: 52,
+    title: 'Electronics Shopify Store',
+    category: 'shopify',
+    categoryLabel: 'Shopify',
+    description: 'Tech storefront with spec comparison tables, bundle upsells, and warranty add-ons.',
+    tech: ['Shopify', 'Metafields', 'Upsell Apps'],
+    image: shopifyElectronics,
+    color: 'from-sky-300 to-blue-500',
+    results: ['+31% AOV', 'Compare feature built', '1.7s LCP'],
+  },
+  {
+    id: 53,
+    title: 'Restaurant Wix Website',
+    category: 'wix',
+    categoryLabel: 'Wix',
+    description: 'Warm, appetite-driven Wix site with digital menu, reservations, and online ordering.',
+    tech: ['Wix', 'Wix Restaurants', 'SEO'],
+    image: wixRestaurant,
+    color: 'from-orange-300 to-red-400',
+    results: ['Online ordering live', '+58% reservations', 'Menu self-managed'],
+  },
+  {
+    id: 54,
+    title: 'Minimal Webflow Portfolio',
+    category: 'webflow',
+    categoryLabel: 'Webflow',
+    description: 'Whitespace-first personal portfolio with CMS case studies and smooth page transitions.',
+    tech: ['Webflow', 'CMS', 'Page Transitions'],
+    image: webflowPortfolio,
+    color: 'from-neutral-300 to-slate-400',
+    results: ['100 accessibility score', '+3x enquiries', 'Built in 8 days'],
+  },
+  {
+    id: 55,
+    title: 'Artist Gallery Squarespace',
+    category: 'squarespace',
+    categoryLabel: 'Squarespace',
+    description: 'Gallery-style Squarespace site with print shop, collection pages, and exhibition archive.',
+    tech: ['Squarespace', 'Commerce', 'Custom CSS'],
+    image: squarespaceArtist,
+    color: 'from-stone-300 to-amber-400',
+    results: ['Print sales enabled', '+72% gallery views', 'Archive CMS'],
+  },
+  {
+    id: 56,
+    title: 'Portfolio Template Collection',
+    category: 'templates',
+    categoryLabel: 'Templates',
+    description: 'Ten portfolio and personal brand templates with editable sections and light/dark variants.',
+    tech: ['React', 'Tailwind', 'Theme Variants'],
+    image: templatesPortfolio,
+    color: 'from-sky-200 to-orange-300',
+    results: ['10 templates', 'Light + dark modes', 'One-click deploy'],
+  },
+  {
+    id: 57,
+    title: 'Recipe Ebook Design',
+    category: 'ebook',
+    categoryLabel: 'Ebook Design',
+    description: 'Illustrated cookbook layout with photo grids, step callouts, and matching digital edition.',
+    tech: ['InDesign', 'Editorial Layout', 'Photo Retouch'],
+    image: ebookCookbook,
+    color: 'from-amber-200 to-orange-400',
+    results: ['80-page cookbook', 'Print + tablet editions', 'Top seller launch'],
   },
 ];
 
