@@ -9,6 +9,9 @@ import { Server, Database, Shield, Zap, Code, Lock, ArrowRight } from 'lucide-re
 import heroImage from '@/assets/services/backend-development.png';
 import ProcessSection from '@/components/services/ProcessSection';
 import CaseStudySection from '@/components/services/CaseStudySection';
+import csBackendApi from '@/assets/portfolio/backend-api.jpg';
+import csBackendMicroservices from '@/assets/portfolio/backend-microservices.jpg';
+import csCloudMonitoring from '@/assets/portfolio/cloud-monitoring.jpg';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -115,21 +118,21 @@ const BackendDevelopment = () => {
             title: 'Payment Processing API',
             category: 'FinTech',
             description: 'High-throughput payment gateway handling millions of transactions.',
-            image: 'https://images.unsplash.com/photo-1563986768609-322da13575f2?w=600&auto=format&fit=crop',
+            image: csBackendApi,
             results: ['10M+ transactions/month', '99.999% uptime', 'PCI DSS compliant'],
           },
           {
             title: 'Real-time Chat System',
             category: 'WebSocket',
             description: 'Scalable messaging platform with presence and typing indicators.',
-            image: 'https://images.unsplash.com/photo-1611606063065-ee7946f0787a?w=600&auto=format&fit=crop',
+            image: csBackendMicroservices,
             results: ['500K concurrent users', '<50ms latency', 'End-to-end encrypted'],
           },
           {
             title: 'Data Pipeline Platform',
             category: 'Big Data',
             description: 'ETL pipeline processing terabytes of data for analytics.',
-            image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&auto=format&fit=crop',
+            image: csCloudMonitoring,
             results: ['5TB daily processing', '90% faster insights', 'Cost reduced by 50%'],
           },
         ]}

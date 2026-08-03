@@ -7,6 +7,9 @@ import PricingPackages, { PricingPackage } from '@/components/PricingPackages';
 import FloatingElements from '@/components/FloatingElements';
 import ProcessSection from '@/components/services/ProcessSection';
 import CaseStudySection from '@/components/services/CaseStudySection';
+import csMarketingSeo from '@/assets/portfolio/marketing-seo.jpg';
+import csMarketingCampaign from '@/assets/portfolio/marketing-campaign.jpg';
+import csMarketingEmail from '@/assets/portfolio/marketing-email.jpg';
 
 const DigitalMarketing = () => {
   const features = [
@@ -270,21 +273,21 @@ const DigitalMarketing = () => {
             title: 'SaaS Lead Generation',
             category: 'B2B Marketing',
             description: 'Comprehensive inbound marketing strategy for a SaaS company.',
-            image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&auto=format&fit=crop',
+            image: csMarketingSeo,
             results: ['500% increase in leads', '200% ROI on ad spend', '50K monthly organic visits'],
           },
           {
             title: 'E-Commerce Growth',
             category: 'Social Media',
             description: 'Social media marketing campaign for a fashion brand.',
-            image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&auto=format&fit=crop',
+            image: csMarketingCampaign,
             results: ['1M+ social impressions', '300% revenue growth', '15K new followers/month'],
           },
           {
             title: 'Local Business SEO',
             category: 'SEO',
             description: 'Local SEO campaign for a multi-location restaurant chain.',
-            image: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&auto=format&fit=crop',
+            image: csMarketingEmail,
             results: ['#1 ranking for 50+ keywords', '400% increase in foot traffic', 'Google Maps top 3'],
           },
         ]}

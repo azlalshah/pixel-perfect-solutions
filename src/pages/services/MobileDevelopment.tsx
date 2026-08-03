@@ -7,6 +7,9 @@ import PricingPackages, { PricingPackage } from '@/components/PricingPackages';
 import FloatingElements from '@/components/FloatingElements';
 import ProcessSection from '@/components/services/ProcessSection';
 import CaseStudySection from '@/components/services/CaseStudySection';
+import csMobileHealthcare from '@/assets/portfolio/mobile-healthcare.jpg';
+import csMobileFooddelivery from '@/assets/portfolio/mobile-fooddelivery.jpg';
+import csMobileFitness from '@/assets/portfolio/mobile-fitness.jpg';
 
 const MobileDevelopment = () => {
   const features = [
@@ -257,21 +260,21 @@ const MobileDevelopment = () => {
             title: 'Healthcare Appointment App',
             category: 'iOS & Android',
             description: 'Patient booking app with telemedicine and health tracking features.',
-            image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&auto=format&fit=crop',
+            image: csMobileHealthcare,
             results: ['100K+ downloads', '4.8 star rating', '60% less no-shows'],
           },
           {
             title: 'Food Delivery Platform',
             category: 'React Native',
             description: 'Real-time delivery tracking with driver and restaurant management.',
-            image: 'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&auto=format&fit=crop',
+            image: csMobileFooddelivery,
             results: ['50K+ daily orders', 'Sub-30min delivery', '$5M revenue in Year 1'],
           },
           {
             title: 'Fitness Tracking App',
             category: 'Flutter',
             description: 'Comprehensive fitness app with AI-powered workout recommendations.',
-            image: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?w=600&auto=format&fit=crop',
+            image: csMobileFitness,
             results: ['200K+ active users', '85% weekly retention', 'Featured by Apple'],
           },
         ]}

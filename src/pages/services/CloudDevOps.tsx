@@ -7,6 +7,9 @@ import PricingPackages, { PricingPackage } from '@/components/PricingPackages';
 import FloatingElements from '@/components/FloatingElements';
 import ProcessSection from '@/components/services/ProcessSection';
 import CaseStudySection from '@/components/services/CaseStudySection';
+import csCloudPipeline from '@/assets/portfolio/cloud-pipeline.jpg';
+import csCloudMonitoring from '@/assets/portfolio/cloud-monitoring.jpg';
+import csBackendMicroservices from '@/assets/portfolio/backend-microservices.jpg';
 
 const CloudDevOps = () => {
   const features = [
@@ -266,21 +269,21 @@ const CloudDevOps = () => {
             title: 'Multi-Cloud Migration',
             category: 'AWS + Azure',
             description: 'Migrated a monolithic app to microservices across multiple cloud providers.',
-            image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&auto=format&fit=crop',
+            image: csCloudPipeline,
             results: ['99.99% uptime achieved', '60% cost reduction', 'Zero downtime migration'],
           },
           {
             title: 'CI/CD Pipeline Automation',
             category: 'DevOps',
             description: 'Built fully automated deployment pipeline for a fintech company.',
-            image: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop',
+            image: csCloudMonitoring,
             results: ['Deploy in < 5 minutes', '90% fewer manual tasks', 'SOC2 compliant'],
           },
           {
             title: 'Kubernetes Platform',
             category: 'Container Orchestration',
             description: 'Enterprise Kubernetes platform managing 200+ microservices.',
-            image: 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=600&auto=format&fit=crop',
+            image: csBackendMicroservices,
             results: ['Auto-scaling to 10K+ pods', '40% infrastructure savings', '24/7 monitoring'],
           },
         ]}

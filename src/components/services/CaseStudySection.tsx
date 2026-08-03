@@ -37,6 +37,9 @@ const CaseStudySection = ({ title = 'Case Studies', subtitle = 'Our Work', cases
                 <img
                   src={item.image}
                   alt={item.title}
+                  loading="lazy"
+                  width={1024}
+                  height={768}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute top-4 left-4">
