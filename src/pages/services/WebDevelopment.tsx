@@ -8,6 +8,9 @@ import FloatingElements from '@/components/FloatingElements';
 import ProcessSection from '@/components/services/ProcessSection';
 import CaseStudySection from '@/components/services/CaseStudySection';
 import BenefitsSection from '@/components/services/BenefitsSection';
+import csWebEcommerce from '@/assets/portfolio/web-ecommerce.jpg';
+import csWebSaas from '@/assets/portfolio/web-saas.jpg';
+import csWebRestaurant from '@/assets/portfolio/web-restaurant.jpg';
 
 const WebDevelopment = () => {
   const features = [
@@ -245,21 +248,21 @@ const WebDevelopment = () => {
             title: 'E-Commerce Platform Redesign',
             category: 'Web App',
             description: 'Complete rebuild of an e-commerce platform resulting in 3x faster load times.',
-            image: 'https://images.unsplash.com/photo-1661956602116-aa6865609028?w=600&auto=format&fit=crop',
+            image: csWebEcommerce,
             results: ['300% increase in page speed', '45% higher conversion rate', '$2M+ in additional revenue'],
           },
           {
             title: 'SaaS Dashboard Application',
             category: 'Enterprise',
             description: 'Custom analytics dashboard for a Fortune 500 company with real-time data.',
-            image: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&auto=format&fit=crop',
+            image: csWebSaas,
             results: ['50K+ daily active users', '99.99% uptime achieved', 'Reduced costs by 40%'],
           },
           {
             title: 'Restaurant Booking System',
             category: 'Full Stack',
             description: 'Online reservation platform with table management and customer notifications.',
-            image: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&auto=format&fit=crop',
+            image: csWebRestaurant,
             results: ['10K+ bookings per month', '90% customer satisfaction', 'Automated 80% of operations'],
           },
         ]}

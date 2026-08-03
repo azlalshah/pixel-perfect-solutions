@@ -7,6 +7,9 @@ import PricingPackages, { PricingPackage } from '@/components/PricingPackages';
 import FloatingElements from '@/components/FloatingElements';
 import ProcessSection from '@/components/services/ProcessSection';
 import CaseStudySection from '@/components/services/CaseStudySection';
+import csDesignAppui from '@/assets/portfolio/design-appui.jpg';
+import csDesignDashboard from '@/assets/portfolio/design-dashboard.jpg';
+import csDesignSystem from '@/assets/portfolio/design-system.jpg';
 
 const UIUXDesign = () => {
   const features = [
@@ -232,21 +235,21 @@ const UIUXDesign = () => {
             title: 'FinTech App Redesign',
             category: 'Mobile UI',
             description: 'Complete UI/UX overhaul of a banking app serving 500K+ users.',
-            image: 'https://images.unsplash.com/photo-1563986768609-322da13575f2?w=600&auto=format&fit=crop',
+            image: csDesignAppui,
             results: ['60% increase in user engagement', '40% reduction in support tickets', 'App Store rating: 4.8/5'],
           },
           {
             title: 'Healthcare Dashboard',
             category: 'Web Design',
             description: 'Patient management dashboard with intuitive data visualization.',
-            image: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&auto=format&fit=crop',
+            image: csDesignDashboard,
             results: ['30% faster task completion', 'Used by 200+ hospitals', 'Accessibility AA compliant'],
           },
           {
             title: 'E-Learning Platform',
             category: 'Product Design',
             description: 'Gamified learning experience for a K-12 education platform.',
-            image: 'https://images.unsplash.com/photo-1501504905252-473c47e087f8?w=600&auto=format&fit=crop',
+            image: csDesignSystem,
             results: ['85% student retention rate', '2M+ active learners', 'Won UX Design Award 2023'],
           },
         ]}
